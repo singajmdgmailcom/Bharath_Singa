@@ -87,11 +87,11 @@ export default function About() {
                 className="absolute -inset-1 rounded-3xl opacity-40 blur-xl"
                 style={{ background: 'linear-gradient(135deg, #00C896, #6366F1)' }}
               />
-              <div className="relative w-64 h-72 md:w-72 md:h-80 rounded-3xl overflow-hidden border-2 border-border dark:border-dark-border shadow-2xl">
+              <div className="relative w-64 h-72 md:w-72 md:h-80 rounded-3xl overflow-hidden border-2 border-border dark:border-dark-border shadow-2xl group cursor-pointer">
                 <img
                   src="/assets/profile.jpg"
                   alt="Singa Bharath Kumar Reddy"
-                  className="w-full h-full object-cover object-top"
+                  className="w-full h-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-110"
                   onError={(e) => {
                     e.currentTarget.style.display = 'none';
                     e.currentTarget.nextSibling.style.display = 'flex';

@@ -80,11 +80,11 @@ export default function Hero() {
               />
 
               {/* Avatar container */}
-              <div className="relative w-56 h-56 md:w-72 md:h-72 rounded-full overflow-hidden border-4 border-bg dark:border-dark-bg shadow-2xl">
+              <div className="relative w-56 h-56 md:w-72 md:h-72 rounded-full overflow-hidden border-4 border-bg dark:border-dark-bg shadow-2xl group cursor-pointer">
                 <img
                   src="/assets/profile.jpg"
                   alt="Singa Bharath Kumar Reddy"
-                  className="w-full h-full object-cover object-top"
+                  className="w-full h-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-110"
                   onError={(e) => {
                     // Fallback to initials if image not found
                     e.currentTarget.style.display = 'none';
