@@ -45,7 +45,7 @@ function CardContent({ item, EduIcon }) {
 
 /* ── desktop row ──────────────────────────────────────── */
 function TimelineRow({ item, index, dotRef }) {
-  const { ref, isInView } = useScrollReveal();
+  const { ref, isInView } = useScrollReveal({ amount: 0, margin: '200px 0px 200px 0px' });
   const isLeft = index % 2 === 0;
   const EduIcon = iconMap[item.icon];
 
@@ -121,7 +121,7 @@ function TimelineRow({ item, index, dotRef }) {
 
 /* ── mobile row ───────────────────────────────────────── */
 function MobileRow({ item, index }) {
-  const { ref, isInView } = useScrollReveal();
+  const { ref, isInView } = useScrollReveal({ amount: 0, margin: '200px 0px 200px 0px' });
   const EduIcon = iconMap[item.icon];
   return (
     <motion.div ref={ref} className="md:hidden flex gap-4 items-start" variants={fadeInLeft} initial="hidden" animate={isInView ? 'visible' : 'hidden'} transition={{ delay: index * 0.12 }}>
