@@ -38,7 +38,7 @@ export default function About() {
   const { ref, isInView } = useScrollReveal();
 
   const stats = [
-    { icon: Briefcase,  value: '2+',  label: 'Projects',     color: '#00C896' },
+    { icon: Briefcase,  value: '3+',  label: 'Projects',     color: '#00C896' },
     { icon: FileCheck,  value: '6',   label: 'Certificates', color: '#6366F1' },
     { icon: Trophy,     value: '4',   label: 'Awards',       color: '#F59E0B' },
     { icon: Code2,      value: '5+',  label: 'Languages',    color: '#EC4899' },

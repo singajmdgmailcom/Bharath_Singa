@@ -18,6 +18,7 @@ import {
   Zap,
   Cpu,
   Monitor,
+  Brain,
 } from 'lucide-react';
 
 export const iconMap = {
@@ -39,4 +40,5 @@ export const iconMap = {
   Zap,
   Cpu,
   Monitor,
+  Brain,
 };
